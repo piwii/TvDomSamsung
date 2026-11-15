@@ -1,0 +1,44 @@
+<div id="md_modal_tv_#id#"></div>
+
+<div eqLogicId='eqLogic_#id#'>
+
+  <img class='tvSamsung_#id#' src="plugins/TvDomSamsung/core/template/dashboard/cmd.action.other.SamsungTv/SamsungTv.png"/>
+  
+  <style>
+  	.no-close .ui-dialog-titlebar-close { display: none; }
+  	.no-titlebar .ui-dialog-titlebar 	{ display: none; }
+  </style>
+  
+  <script>
+  
+	$('.tvSamsung_#id#').css('align','center');
+	$('.tvSamsung_#id#').css('vertical-align','50%');
+		
+	$('.tvSamsung_#id#').on('click', function () {
+		// trouver div parent avec attr = data-eqLogic_id
+	    _parent 		= $('.tvSamsung_#id#').parents().closest('div[data-eqLogic_id]').first();
+        eqlogic_id 		= _parent.attr('data-eqLogic_id');
+        _name_eqLogic 	= _parent.find('a').first();
+		
+		$('#md_modal_tv_#id#').dialog({
+ 			autoOpen: false,
+ 			title: _name_eqLogic[0].innerText, 
+ 			width:	320, 
+ 			height: 420,
+ 			resizable: false,
+ 			position: { my: "center center", at: "center center"},
+			closeText : '',
+			open: function (event, ui) {
+ 			    $('#md_modal_tv_#id#').css('overflow', 'hidden'); //this line does the actual hiding
+ 			  }
+ 			});
+   	
+		$('#md_modal_tv_#id#').load('index.php?v=d&plugin=TvDomSamsung&modal=TvDomSamsung.modal.telecommande&id=' + eqlogic_id).dialog('open');
+
+	});
+	
+  </script>
+</div>
+
+
+

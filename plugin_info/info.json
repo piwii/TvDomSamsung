@@ -1,0 +1,17 @@
+{
+	"id": "TvDomSamsung",
+	"name" : "TvDomSamsung",
+	"description" : "Télécommande pour téléviseurs Samsung Smart TV (connectés)",
+	"icon" : "icon techno-tv",
+	"licence" : "AGPL",
+	"author" : "Bercolly",
+	"hasDependency" : true,
+	"hasOwnDeamon" : true, 
+	"require" : "3.0",
+	"category" :"multimedia",
+	"changelog" : "https://Berco63.github.io/TvDomSamsung/#language#/changelog",
+	"documentation" : "https://Berco63.github.io/TvDomSamsung/#language#/",
+	"changelog_beta" : "https://Berco63.github.io/TvDomSamsung_beta/#language#/changelog",
+	"documentation_beta" : "https://Berco63.github.io/TvDomSamsung_beta/#language#/",
+	"version" : "1.0.N"
+}

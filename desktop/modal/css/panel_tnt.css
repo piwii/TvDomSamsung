@@ -1,0 +1,45 @@
+table.panel_tnt {
+ 	width: 300px;
+	height: 310px;
+	background-color: black;
+	border: 0px;
+	position: absolute;
+	margin-left: -28px;
+}
+
+table.chaines_tv {
+	width: 290px;
+	height: 316px;
+	position: absolute;
+	top: 0px;
+	left: 15px;
+	visibility: visible;
+	/*
+	border: 1px;
+	border-color: grey;
+	*/
+}
+
+td.chaines_tv_page_prec {
+	position: absolute;
+	left: 0px;
+	width: 15px;
+	height: 316px;
+	background-color: rgba(61,61,61,1);
+}
+
+td.chaines_tv_page_suiv {
+	position: absolute;
+	left: 306px;
+	width: 15px;
+	height: 316px;
+	background-color: rgba(61,61,61,1);
+}
+
+img.canal_tv {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 72px;
+	height: 72px;
+}

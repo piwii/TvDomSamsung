@@ -1,0 +1,88 @@
+
+<div class="eqLogic eqLogic-widget allowResize allowReorderCmd allowLayout eqLogic_layout_default multimedia"
+	 data-category="multimedia"
+	 data-tags=""
+	 data-translate-category="Multimédia"
+     data-eqlogic_id="#data-eqlogic_id#"
+     data-eqlogic_uid="tvSamsung_#data-eqlogic_uid#"
+     data-version="#data-version#"
+     style="margin: 4px; padding: 0px; height: 120px; width: 116px">
+
+	<center class="widget-name">
+		<a
+			href="index.php?v=d&amp;p=TvDomSamsung&amp;m=TvDomSamsung&amp;id=#data-eqlogic_id#"
+			style="font-size: 1.5em;">#eqLogic_name#
+		</a>
+	</center>
+
+	<div id="md_modal_tv_#data-eqlogic_id#"></div>
+
+	<style>
+	  		img.tvSamsung_#data-eqlogic_id# { max-width: 100%; max-height: 100%;}
+	</style>
+
+  	<img class='tvSamsung_#data-eqlogic_id#'
+  		 src="plugins/TvDomSamsung/core/template/dashboard/cmd.action.other.SamsungTv/SamsungTv.png"/>
+
+  	<style>
+  		.no-close .ui-dialog-titlebar-close { display: none; }
+  		.no-titlebar .ui-dialog-titlebar 	{ display: none; }
+  	</style>
+
+  <script>
+ 	// trouver div parent avec attr = data-eqLogic_id
+	  _parent 		= $('.tvSamsung_#data-eqlogic_id#').parents().closest('div[data-eqLogic_id]').first();
+	  eqlogic_id 		= _parent.attr('data-eqLogic_id');
+	  _name_eqLogic 	= _parent.find('a').first();
+
+  	//alert('screen-size:' + window.screen.width);
+/* 	var screen_size_width  = 450;
+	var screen_size_height = 500;
+ */
+ 
+	console.log('dimension télcommande pc|tablette -> ' + '#telecommande_largeur#|#telecommande_hauteur#');
+	console.log('dimension télcommande smartphone  -> ' + '#telecommande_smartphone_largeur#|#telecommande_smartphone_hauteur#');
+ 
+ 	var screen_size_width  = #telecommande_largeur#;
+	var screen_size_height = #telecommande_hauteur#;
+
+	if (window.screen.width < 600) {
+		screen_size_width  = #telecommande_smartphone_largeur#;
+		screen_size_height = #telecommande_smartphone_hauteur#;
+	}
+	
+  	$('#md_modal_tv_#data-eqlogic_id#').dialog({
+  		modal: true,
+  		autoOpen: false,
+  		title: _name_eqLogic[0].innerText,
+  		width:	screen_size_width,
+  		height: screen_size_height,
+  		border: 1,
+  		resizable: false,
+  		position: { my: "center center", at: "center center"},
+  		closeText : '',
+  		open: function (event, ui) {
+  		    $('#md_modal_tv_#data-eqlogic_id#').css('overflow', 'hidden'); //this line does the actual hiding
+  		}
+	   });
+
+	$('.tvSamsung_#data-eqlogic_id#').css('align','center');
+	$('.tvSamsung_#data-eqlogic_id#').css('vertical-align','50%');
+
+	$('.tvSamsung_#data-eqlogic_id#').on('click', function () {
+		// trouver div parent avec attr = data-eqLogic_id
+	    _parent 		= $('.tvSamsung_#data-eqlogic_id#').parents().closest('div[data-eqLogic_id]').first();
+		_eqlogic_id 	= _parent.attr('data-eqLogic_id');
+		_name_eqLogic 	= _parent.find('a').first();
+
+
+		$('#md_modal_tv_#data-eqlogic_id#').css('overflow', 'hidden');
+		$('#md_modal_tv_#data-eqlogic_id#').css('background-image', 'url("#tv_wallpaper#")');
+ 		$('#md_modal_tv_#data-eqlogic_id#').load('index.php?v=d&plugin=TvDomSamsung&modal=TvDomSamsung.modal.telecommande&id=' + _eqlogic_id).dialog('open');
+	});
+
+  </script>
+</div>
+
+
+

@@ -1,0 +1,72 @@
+2023-05-22 14:07:40,953 [MainThread  ] [configuration.py:111 -                  log() ] [INFO ]  configuration smartJHDaemon load from smartJHDaemon.conf
+2023-05-22 14:07:40,973 [MainThread  ] [configuration.py:112 -                  log() ] [INFO ]  	configuration.ip_server         = "localhost"
+2023-05-22 14:07:40,974 [MainThread  ] [configuration.py:113 -                  log() ] [INFO ]  	configuration.port_server       = 9100
+2023-05-22 14:07:40,975 [MainThread  ] [configuration.py:114 -                  log() ] [INFO ]  	configuration.ip_tv             = "192.168.1.98"
+2023-05-22 14:07:40,976 [MainThread  ] [configuration.py:115 -                  log() ] [INFO ]  	configuration.port_tv           = 8080
+2023-05-22 14:07:40,978 [MainThread  ] [configuration.py:116 -                  log() ] [INFO ]  	configuration.pinCode           = None
+2023-05-22 14:07:40,978 [MainThread  ] [configuration.py:122 -                  log() ] [INFO ]  	configuration.aesKey            = None
+2023-05-22 14:07:40,979 [MainThread  ] [configuration.py:124 -                  log() ] [INFO ]  	configuration.session_Id        = 0
+2023-05-22 14:07:40,980 [MainThread  ] [configuration.py:130 -                  log() ] [INFO ]  	configuration.http_timeOut      = 2
+2023-05-22 14:07:40,980 [MainThread  ] [configuration.py:131 -                  log() ] [INFO ]  	configuration.cnx_timeOut       = 10
+2023-05-22 14:07:40,982 [MainThread  ] [configuration.py:132 -                  log() ] [INFO ]  	configuration.application_Id    = "721b6fce-4ee6-48ba-8045-955a539edadb"
+2023-05-22 14:07:40,983 [MainThread  ] [configuration.py:133 -                  log() ] [INFO ]  	configuration.user_Id           = "654321"
+2023-05-22 14:07:40,984 [MainThread  ] [configuration.py:134 -                  log() ] [INFO ]  	configuration.device_Id         = "1df4c957-4e1c-42db-aa20-805a1bc13374"
+2023-05-22 14:07:40,985 [MainThread  ] [configuration.py:135 -                  log() ] [INFO ]  	configuration.log_level         = "DEBUG"
+2023-05-22 14:07:40,986 [MainThread  ] [configuration.py:136 -                  log() ] [INFO ]  	configuration.service           = "daemon"
+2023-05-22 14:08:00,575 [MainThread  ] [smartJHDaemon.py:29 -             <module>() ] [INFO ]  *--------------------------------------------------------------------------------
+2023-05-22 14:08:01,913 [MainThread  ] [smartJHDaemon.py:30 -             <module>() ] [INFO ]  smartJHDaemon [V.1.F on 05/02/2019 @ 5:42 PM] Initialisation daemon ...
+2023-05-22 14:08:03,158 [MainThread  ] [smartJHDaemon.py:31 -             <module>() ] [INFO ]  *--------------------------------------------------------------------------------
+2023-05-22 14:08:03,864 [MainThread  ] [smartJHDaemon.py:33 -             <module>() ] [INFO ]  smartJHDaemon starting ... @localhost:9100
+2023-05-22 14:08:05,500 [MainThread  ] [smartcrypto.py:34 -             __init__() ] [INFO ]  init smartcrypto
+2023-05-22 14:08:06,150 [MainThread  ] [smartJHDaemon.py:37 -             <module>() ] [INFO ]  smartJHDaemon [V.1.F on 05/02/2019 @ 5:42 PM] listening on port 9100
+2023-05-22 14:08:07,264 [MainThread  ] [configuration.py:111 -                  log() ] [INFO ]  configuration smartJHDaemon paramètres au démarrage
+2023-05-22 14:08:07,266 [MainThread  ] [configuration.py:112 -                  log() ] [INFO ]  	configuration.ip_server         = "localhost"
+2023-05-22 14:08:07,268 [MainThread  ] [configuration.py:113 -                  log() ] [INFO ]  	configuration.port_server       = 9100
+2023-05-22 14:08:07,270 [MainThread  ] [configuration.py:114 -                  log() ] [INFO ]  	configuration.ip_tv             = "192.168.1.98"
+2023-05-22 14:08:07,273 [MainThread  ] [configuration.py:115 -                  log() ] [INFO ]  	configuration.port_tv           = 8080
+2023-05-22 14:08:07,274 [MainThread  ] [configuration.py:116 -                  log() ] [INFO ]  	configuration.pinCode           = None
+2023-05-22 14:08:07,276 [MainThread  ] [configuration.py:122 -                  log() ] [INFO ]  	configuration.aesKey            = None
+2023-05-22 14:08:07,278 [MainThread  ] [configuration.py:124 -                  log() ] [INFO ]  	configuration.session_Id        = 0
+2023-05-22 14:08:07,280 [MainThread  ] [configuration.py:130 -                  log() ] [INFO ]  	configuration.http_timeOut      = 2
+2023-05-22 14:08:07,282 [MainThread  ] [configuration.py:131 -                  log() ] [INFO ]  	configuration.cnx_timeOut       = 10
+2023-05-22 14:08:07,284 [MainThread  ] [configuration.py:132 -                  log() ] [INFO ]  	configuration.application_Id    = "721b6fce-4ee6-48ba-8045-955a539edadb"
+2023-05-22 14:08:07,285 [MainThread  ] [configuration.py:133 -                  log() ] [INFO ]  	configuration.user_Id           = "654321"
+2023-05-22 14:08:07,287 [MainThread  ] [configuration.py:134 -                  log() ] [INFO ]  	configuration.device_Id         = "1df4c957-4e1c-42db-aa20-805a1bc13374"
+2023-05-22 14:08:07,288 [MainThread  ] [configuration.py:135 -                  log() ] [INFO ]  	configuration.log_level         = "DEBUG"
+2023-05-22 14:08:07,289 [MainThread  ] [configuration.py:136 -                  log() ] [INFO ]  	configuration.service           = "daemon"
+2023-05-22 19:29:19,456 [MainThread  ] [configuration.py:111 -                  log() ] [INFO ]  configuration smartJHDaemon load from smartJHDaemon.conf
+2023-05-22 19:29:19,476 [MainThread  ] [configuration.py:112 -                  log() ] [INFO ]  	configuration.ip_server         = "localhost"
+2023-05-22 19:29:19,477 [MainThread  ] [configuration.py:113 -                  log() ] [INFO ]  	configuration.port_server       = 9100
+2023-05-22 19:29:19,478 [MainThread  ] [configuration.py:114 -                  log() ] [INFO ]  	configuration.ip_tv             = "192.168.1.98"
+2023-05-22 19:29:19,479 [MainThread  ] [configuration.py:115 -                  log() ] [INFO ]  	configuration.port_tv           = 8080
+2023-05-22 19:29:19,479 [MainThread  ] [configuration.py:116 -                  log() ] [INFO ]  	configuration.pinCode           = None
+2023-05-22 19:29:19,481 [MainThread  ] [configuration.py:122 -                  log() ] [INFO ]  	configuration.aesKey            = None
+2023-05-22 19:29:19,482 [MainThread  ] [configuration.py:124 -                  log() ] [INFO ]  	configuration.session_Id        = 0
+2023-05-22 19:29:19,483 [MainThread  ] [configuration.py:130 -                  log() ] [INFO ]  	configuration.http_timeOut      = 2
+2023-05-22 19:29:19,484 [MainThread  ] [configuration.py:131 -                  log() ] [INFO ]  	configuration.cnx_timeOut       = 10
+2023-05-22 19:29:19,485 [MainThread  ] [configuration.py:132 -                  log() ] [INFO ]  	configuration.application_Id    = "721b6fce-4ee6-48ba-8045-955a539edadb"
+2023-05-22 19:29:19,486 [MainThread  ] [configuration.py:133 -                  log() ] [INFO ]  	configuration.user_Id           = "654321"
+2023-05-22 19:29:19,487 [MainThread  ] [configuration.py:134 -                  log() ] [INFO ]  	configuration.device_Id         = "1df4c957-4e1c-42db-aa20-805a1bc13374"
+2023-05-22 19:29:19,489 [MainThread  ] [configuration.py:135 -                  log() ] [INFO ]  	configuration.log_level         = "DEBUG"
+2023-05-22 19:29:19,490 [MainThread  ] [configuration.py:136 -                  log() ] [INFO ]  	configuration.service           = "daemon"
+2023-05-22 19:29:21,103 [MainThread  ] [smartJHDaemon.py:29 -             <module>() ] [INFO ]  *--------------------------------------------------------------------------------
+2023-05-22 19:29:21,106 [MainThread  ] [smartJHDaemon.py:30 -             <module>() ] [INFO ]  smartJHDaemon [V.1.F on 05/02/2019 @ 5:42 PM] Initialisation daemon ...
+2023-05-22 19:29:21,108 [MainThread  ] [smartJHDaemon.py:31 -             <module>() ] [INFO ]  *--------------------------------------------------------------------------------
+2023-05-22 19:29:21,110 [MainThread  ] [smartJHDaemon.py:33 -             <module>() ] [INFO ]  smartJHDaemon starting ... @localhost:9100
+2023-05-22 19:29:21,125 [MainThread  ] [smartcrypto.py:34 -             __init__() ] [INFO ]  init smartcrypto
+2023-05-22 19:29:21,128 [MainThread  ] [smartJHDaemon.py:37 -             <module>() ] [INFO ]  smartJHDaemon [V.1.F on 05/02/2019 @ 5:42 PM] listening on port 9100
+2023-05-22 19:29:21,130 [MainThread  ] [configuration.py:111 -                  log() ] [INFO ]  configuration smartJHDaemon paramètres au démarrage
+2023-05-22 19:29:21,133 [MainThread  ] [configuration.py:112 -                  log() ] [INFO ]  	configuration.ip_server         = "localhost"
+2023-05-22 19:29:21,136 [MainThread  ] [configuration.py:113 -                  log() ] [INFO ]  	configuration.port_server       = 9100
+2023-05-22 19:29:21,138 [MainThread  ] [configuration.py:114 -                  log() ] [INFO ]  	configuration.ip_tv             = "192.168.1.98"
+2023-05-22 19:29:21,140 [MainThread  ] [configuration.py:115 -                  log() ] [INFO ]  	configuration.port_tv           = 8080
+2023-05-22 19:29:21,142 [MainThread  ] [configuration.py:116 -                  log() ] [INFO ]  	configuration.pinCode           = None
+2023-05-22 19:29:21,145 [MainThread  ] [configuration.py:122 -                  log() ] [INFO ]  	configuration.aesKey            = None
+2023-05-22 19:29:21,147 [MainThread  ] [configuration.py:124 -                  log() ] [INFO ]  	configuration.session_Id        = 0
+2023-05-22 19:29:21,149 [MainThread  ] [configuration.py:130 -                  log() ] [INFO ]  	configuration.http_timeOut      = 2
+2023-05-22 19:29:21,151 [MainThread  ] [configuration.py:131 -                  log() ] [INFO ]  	configuration.cnx_timeOut       = 10
+2023-05-22 19:29:21,153 [MainThread  ] [configuration.py:132 -                  log() ] [INFO ]  	configuration.application_Id    = "721b6fce-4ee6-48ba-8045-955a539edadb"
+2023-05-22 19:29:21,155 [MainThread  ] [configuration.py:133 -                  log() ] [INFO ]  	configuration.user_Id           = "654321"
+2023-05-22 19:29:21,156 [MainThread  ] [configuration.py:134 -                  log() ] [INFO ]  	configuration.device_Id         = "1df4c957-4e1c-42db-aa20-805a1bc13374"
+2023-05-22 19:29:21,158 [MainThread  ] [configuration.py:135 -                  log() ] [INFO ]  	configuration.log_level         = "DEBUG"
+2023-05-22 19:29:21,159 [MainThread  ] [configuration.py:136 -                  log() ] [INFO ]  	configuration.service           = "daemon"
