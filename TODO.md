@@ -1,0 +1,1 @@
+- actuellement c'est le repo Gitea qui est source de vérité et push mirror sur GitHub. Il faudrait faire l'inverse, c'est-à-dire que GitHub devienne la source de vérité et que Gitea soit un miroir pull. Cela permettrait de centraliser les contributions sur GitHub tout en conservant Gitea pour les besoins internes.
