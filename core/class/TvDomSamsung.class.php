@@ -432,7 +432,7 @@ class TvDomSamsungCmd extends cmd {
 					break;
 					
 				case 'sendkey' :  // série de commandes, fonction utilisée depuis scénario ou ajax
-				    Logger::debug (  __ ( 'eqLogic.cmd -> Commande sendkey touche(s):', __FILE__ ), $_options['slider'] );
+				    Logger::debug (  __ ( 'eqLogic.cmd -> Commande sendkey touche(s):', __FILE__ ), $_options['slider'] ?? '' );
 				    if(isset($_options['slider'])) {
 				        $this->sendCmdsAsString($_options['slider']);
 				    } else {
@@ -489,8 +489,8 @@ class TvDomSamsungCmd extends cmd {
     
 	    $_count                = 0;
 	    
-	    $_interval_pause     = $this->getEqLogic()->getConfiguration ( 'scenario_tps_pause' ) * 1000;
-	    $_interval_pause_num = $this->getEqLogic()->getConfiguration ( 'scenario_tps_pause_num' ) * 1000;
+	    $_interval_pause     = (int) ((float) $this->getEqLogic()->getConfiguration ( 'scenario_tps_pause' ) * 1000);
+	    $_interval_pause_num = (int) ((float) $this->getEqLogic()->getConfiguration ( 'scenario_tps_pause_num' ) * 1000);
 	    $_keys                 = explode ('|', strtoupper($_str));
 	    
 	    Logger::debug ( 'sendCmdsAsString  -> ', $_str  . ' latence ms ' . $_interval_pause . ' latence (num) ms ' . $_interval_pause_num);
