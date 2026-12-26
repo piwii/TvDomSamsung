@@ -234,6 +234,7 @@ function SaveConfiguration(eqLogic_name, modele_tv)
             cmd:[
               	{id: null, name:'Activer' ,logicalId: 'activer', type:'action', subType:'other',  isVisible :'1'}, 
                 {id: null, name:'On'      ,logicalId: 'on',      type:'action', subType:'other',  isVisible :'0'}, 
+                {id: null, name:'OnOff'   ,logicalId: 'on_off',  type:'action', subType:'other',  isVisible :'0'}, 
                 {id: null, name:'Off'  	  ,logicalId: 'off',  	 type:'action', subType:'other',  isVisible :'0'}, 
             	{id: null, name:'Mute'	  ,logicalId: 'mute',    type:'action', subType:'other',  isVisible :'0'},
             	{id: null, name:'Zap'	  ,logicalId: 'zap',     type:'action', subType:'slider', isVisible :'0'},
