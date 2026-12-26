@@ -420,6 +420,16 @@ class TvDomSamsungCmd extends cmd {
 				    break;
 				
 				case 'off' :
+				    // KEY_POWER is a toggle: do nothing if the TV says it is not on
+				    $_tv = $this->getTvParametres();
+				    if (!$_tv->isLegacyTv()) {
+				        $_url = ($_tv->isSSLEncoded() ? 'https' : 'http') . '://' . $_tv->getRemoteIP() . ':' . $_tv->getRemotePort() . '/api/v2/';
+				        $_ctx = stream_context_create(array('http' => array('timeout' => 3), 'ssl' => array('verify_peer' => false, 'verify_peer_name' => false)));
+				        $_info = json_decode((string) @file_get_contents($_url, false, $_ctx), true);
+				        $_state = $_info['device']['PowerState'] ?? null;
+				        Logger::debug('off, PowerState ->', (string) $_state);
+				        if ($_state !== null && $_state !== 'on') break;
+				    }
 				    // disable WOL and send KEY_POWER !!!
 				    $tvParameters = $this->getTvParametres();
 				    $tvParameters->setWolOff();
