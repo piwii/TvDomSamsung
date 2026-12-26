@@ -415,6 +415,7 @@ class TvDomSamsungCmd extends cmd {
 					$this->sendKey ( 'KEY_MUTE' );
 					break;
 				
+				case 'on' :
 				case 'on_off' :
 				    $this->sendKey ( 'KEY_POWER' );
 				    break;
